@@ -40,11 +40,11 @@ ________________________________________________________________________________
 
 ____________________________________________________________________________________________________________________________________________________________________
 
-## ⚙️ Tecnologias e ferramentas
+## ⚙️ Tecnologias e ferramentas Usadas
 
 ### Linguagens de programação
 
-Python | JavaScript | CS#
+Python | JavaScript | C#
 
 ### Frontend
 
@@ -60,10 +60,10 @@ MicrosoftSQL Server | PostgreSQL
 
 ### Infraestrutura e ferramentas
 
-Docker | Git/GitHub | Zabbix
+Docker | Git/GitHub | Zabbix | Netbox
 
 ### Ferramentas de desenvolvimento
-VS Code | Visual Studio | OpenAI Codex | Claude 
+VMware | OpenAI Codex | Claude 
 ____________________________________________________________________________________________________________________________________________________________________
 
 ## 🚀 Experiência e áreas de atuação 
