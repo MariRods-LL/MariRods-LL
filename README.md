@@ -89,7 +89,7 @@ Integração com plataformas como Zabbix e NetBox para captura, processamento, o
 
 Experiência no desenvolvimento de aplicações utilizando C# e .NET, incluindo sistemas de gestão e controle de estoque.
 ### Jogos Digitais
-Experiência no planejamento e Desenvolvimento de jogos Digitais desde do Design até a programação do jogo sempre pensando na experiência do jogador. <div align="center"> 
+Experiência no planejamento e desenvolvimento de jogos Digitais desde do Design até a programação do jogo com Godot, Unity e Gamemaker, sempre pensando na experiência do jogador. <div align="center"> 
 
 
 ____________________________________________________________________________________________________________________________________________________________________
