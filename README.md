@@ -87,7 +87,11 @@ Integração com plataformas como Zabbix e NetBox para captura, processamento, o
 
 ### Aplicações desktop
 
-Experiência no desenvolvimento de aplicações utilizando C# e .NET, incluindo sistemas de gestão e controle de estoque.<div align="center"> 
+Experiência no desenvolvimento de aplicações utilizando C# e .NET, incluindo sistemas de gestão e controle de estoque.
+### Jogos Digitais
+Experiência no planejamento e Desenvolvimento de jogos Digitais desde do Design até a programação do jogo sempre pensando na experiência do jogador. <div align="center"> 
+
+
 ____________________________________________________________________________________________________________________________________________________________________
 
 
